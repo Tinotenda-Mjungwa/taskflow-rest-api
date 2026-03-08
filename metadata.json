@@ -1,0 +1,5 @@
+{
+  "name": "TaskFlow REST API",
+  "description": "A robust, layered REST API for To-Do List management with JWT authentication, following Spring Boot architectural patterns.",
+  "requestFramePermissions": []
+}
